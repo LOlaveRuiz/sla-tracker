@@ -1,6 +1,6 @@
 # SLA Tracker API
 
-![CI](https://github.com/TU_USUARIO/sla-tracker/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/LOlaveRuiz/sla-tracker/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
